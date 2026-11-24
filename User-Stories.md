@@ -1,4 +1,4 @@
-## [[US-01. Просмотр каталога](https://github.com/andrewfroze/team-project-interview/issues/1)](https://github.com/andrewfroze/team-project-interview/issues/1)
+## [US-01. Просмотр каталога](https://github.com/andrewfroze/team-project-interview/issues/1)
 
 **Как** покупатель,  
 **я хочу** видеть список доступных товаров,  
@@ -12,7 +12,7 @@
 - Если товары отсутствуют, отображается соответствующее сообщение.
 - Пользователь может переходить на страницу подробной информации о товаре.
 
-## [[US-02. Поиск товаров](https://github.com/andrewfroze/team-project-interview/issues/2)](https://github.com/andrewfroze/team-project-interview/issues/2)
+## [US-02. Поиск товаров](https://github.com/andrewfroze/team-project-interview/issues/2)
 
 **Как** покупатель,  
 **я хочу** искать товары по названию,  
@@ -26,7 +26,7 @@
 - При отсутствии результатов отображается соответствующее сообщение.
 - Пользователь может очистить поисковый запрос и вернуться к просмотру каталога.
 
-## [[US-03. Фильтрация по категориям](https://github.com/andrewfroze/team-project-interview/issues/3)](https://github.com/andrewfroze/team-project-interview/issues/3)
+## [US-03. Фильтрация по категориям](https://github.com/andrewfroze/team-project-interview/issues/3)
 
 **Как** покупатель,  
 **я хочу** выбирать категорию товаров,  
@@ -39,7 +39,7 @@
 - Пользователь может сбросить фильтр и вернуться ко всему каталогу.
 - Категория может быть указана в URL, чтобы открыть каталог с соответствующим фильтром напрямую.
 
-## [[US-04. Сортировка товаров](https://github.com/andrewfroze/team-project-interview/issues/4)](https://github.com/andrewfroze/team-project-interview/issues/4)
+## [US-04. Сортировка товаров](https://github.com/andrewfroze/team-project-interview/issues/4)
 
 **Как** покупатель,  
 **я хочу** сортировать товары,  
@@ -51,7 +51,7 @@
 - Порядок товаров соответствует выбранным настройкам.
 - Сортировка применяется при загрузке каталога и поиске товаров.
 
-## US-05. Просмотр подробной информации о товаре](https://github.com/andrewfroze/team-project-interview/issues/5)
+## [US-05. Просмотр подробной информации о товаре](https://github.com/andrewfroze/team-project-interview/issues/5)
 
 **Как** покупатель,  
 **я хочу** открыть подробную страницу товара,  
@@ -65,7 +65,7 @@
 - При невозможности загрузить товар отображается понятное сообщение об ошибке.
 - При переходе по несуществующему адресу отображается страница ошибки.
 
-## [[US-06. Добавление товара в корзину](https://github.com/andrewfroze/team-project-interview/issues/6)](https://github.com/andrewfroze/team-project-interview/issues/6)
+## [US-06. Добавление товара в корзину](https://github.com/andrewfroze/team-project-interview/issues/6)
 
 **Как** покупатель,  
 **я хочу** добавлять товары в корзину,  
@@ -78,7 +78,7 @@
 - Счётчик корзины обновляется после добавления товара.
 - Пользователь получает уведомление об успешном добавлении товара.
 
-## [[US-07. Изменение количества товара](https://github.com/andrewfroze/team-project-interview/issues/7)](https://github.com/andrewfroze/team-project-interview/issues/7)
+## [US-07. Изменение количества товара](https://github.com/andrewfroze/team-project-interview/issues/7)
 
 **Как** покупатель,  
 **я хочу** изменять количество товара в корзине,  
@@ -91,7 +91,7 @@
 - Стоимость соответствующей позиции пересчитывается после изменения количества.
 - Общая стоимость корзины и счётчик товаров обновляются.
 
-## [[US-08. Удаление товара из корзины](https://github.com/andrewfroze/team-project-interview/issues/8)](https://github.com/andrewfroze/team-project-interview/issues/8)
+## [US-08. Удаление товара из корзины](https://github.com/andrewfroze/team-project-interview/issues/8)
 
 **Как** покупатель,  
 **я хочу** удалять товары из корзины,  
@@ -104,7 +104,7 @@
 - Счётчик корзины обновляется.
 - Если удалён последний товар, отображается состояние пустой корзины.
 
-## [[US-09. Просмотр итоговой стоимости](https://github.com/andrewfroze/team-project-interview/issues/9)](https://github.com/andrewfroze/team-project-interview/issues/9)
+## [US-09. Просмотр итоговой стоимости](https://github.com/andrewfroze/team-project-interview/issues/9)
 
 **Как** покупатель,  
 **я хочу** видеть стоимость товаров и общую стоимость покупок,  
@@ -119,7 +119,7 @@
 - Экономия отображается как разница между исходной и итоговой стоимостью.
 - Все суммы обновляются после добавления, удаления или изменения количества товаров.
 
-## [[US-10. Сохранение корзины](https://github.com/andrewfroze/team-project-interview/issues/10)](https://github.com/andrewfroze/team-project-interview/issues/10)
+## [US-10. Сохранение корзины](https://github.com/andrewfroze/team-project-interview/issues/10)
 
 **Как** покупатель,  
 **я хочу** сохранять содержимое корзины,  
@@ -132,7 +132,7 @@
 - Элементы корзины, не прошедшие проверку структуры и типов, не загружаются.
 - Ошибки чтения и записи LocalStorage не приводят к аварийному завершению приложения.
 
-## [[US-11. Просмотр информации о проекте](https://github.com/andrewfroze/team-project-interview/issues/11)](https://github.com/andrewfroze/team-project-interview/issues/11)
+## [[US-11. Просмотр информации о проекте](https://github.com/andrewfroze/team-project-interview/issues/11)
 
 **Как** посетитель,  
 **я хочу** ознакомиться с информацией о проекте и разработчиках,  
@@ -144,7 +144,7 @@
 - Указаны участники команды.
 - Страница доступна через навигацию приложения.
 
-## [[US-12. Адаптивный интерфейс](https://github.com/andrewfroze/team-project-interview/issues/12)](https://github.com/andrewfroze/team-project-interview/issues/12)
+## [US-12. Адаптивный интерфейс](https://github.com/andrewfroze/team-project-interview/issues/12)
 
 **Как** пользователь мобильного устройства,  
 **я хочу** удобно пользоваться магазином на небольшом экране,  
@@ -157,7 +157,7 @@
 - Страница не должна иметь горизонтальную прокрутку без необходимости.
 - Страница корзины остаётся удобной для просмотра и управления товарами на небольших экранах.
 
-## [[US-13. Обработка ошибок](https://github.com/andrewfroze/team-project-interview/issues/13)](https://github.com/andrewfroze/team-project-interview/issues/13)
+## [US-13. Обработка ошибок](https://github.com/andrewfroze/team-project-interview/issues/13)
 
 **Как** пользователь,  
 **я хочу** получать понятные сообщения при возникновении ошибок,  
@@ -172,7 +172,7 @@
 - Отсутствие данных и некорректные ответы API обрабатываются безопасно.
 - Ошибка отдельной операции не должна приводить к аварийному завершению всего приложения.
 
-## [[US-14. Переключение ночного режима](https://github.com/andrewfroze/team-project-interview/issues/14)](https://github.com/andrewfroze/team-project-interview/issues/14)
+## [US-14. Переключение ночного режима](https://github.com/andrewfroze/team-project-interview/issues/14)
 
 **Как** пользователь,  
 **я хочу** включать и выключать ночной режим,  
@@ -186,7 +186,7 @@
 - Положение эффекта фонарика обновляется при перемещении указателя.
 - Положение эффекта сохраняется в пределах текущей сессии.
 
-## [[US-15. Постраничная навигация каталога](https://github.com/andrewfroze/team-project-interview/issues/15)](https://github.com/andrewfroze/team-project-interview/issues/15)
+## [US-15. Постраничная навигация каталога](https://github.com/andrewfroze/team-project-interview/issues/15)
 
 **Как** покупатель,  
 **я хочу** просматривать каталог по страницам,  
